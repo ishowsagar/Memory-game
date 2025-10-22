@@ -1,0 +1,19 @@
+{
+  "name": "Scrim-s06igpo",
+  "description": "https://scrimba.com/memory-game-in-react-c0a3odsk39/~04qq",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "html-entities": "2.5.2",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "*"
+  }
+}
